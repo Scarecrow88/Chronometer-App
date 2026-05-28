@@ -1,0 +1,11 @@
+:root {
+    --first-color: #000000;
+    --second-color: #242d00;
+    --third-color: #55600e;
+    --fourth-color: #949a1b;
+    --fifth-color: #e1db28;
+    --text-color: #fffbea;
+    --color-text-shadow: lightslategray;
+    --scrollbar-track: #e1db28;
+    --scrollbar-thumb: #55600e;
+}

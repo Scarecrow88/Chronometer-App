@@ -15,11 +15,11 @@ body {
     width: 10px;
 }
 .bodybox::-webkit-scrollbar-track {
-    background-color: var(--scrollbar-track);
+    background-color: #759b62;
     border-radius: 5px;
 }
 .bodybox::-webkit-scrollbar-thumb {
-    background-color: var(--scrollbar-thumb);
+    background-color: #093129;
     border-radius: 5px;
 }
 .navheader {

@@ -4,7 +4,7 @@
 - Detener cronometro
 - Reiniciar cronometro
 ## Tecnologías utilizadas
-- **Frontend:** JavaScript, HTML, CSS
+- **Frontend:** React.js, JavaScript, HTML, CSS
 ## Arquitecturas
 - Monolitica
 > Vista 1 de la pagina <br>
